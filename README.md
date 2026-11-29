@@ -17,15 +17,24 @@
 
 ## 🚀 Things I've Built
 
+### 🏢 Software Studio
+🔗 <a href="https://www.linkclicks.com" target="_blank" rel="noopener noreferrer"><strong>Link Clicks Inc.</strong></a> - Founder & CEO of an Ottawa software development studio
+- We design, build and run web and mobile apps, SaaS platforms, AI integrations and custom models
+- We publish our own products, **MarketingBase** and **CycleCam**, and build for clients too
+- Client work includes custom software, ecommerce integrations (Shopify, WooCommerce, Wix), ad-platform API integrations, and SEO/GEO
+- 🔗 <strong>Visit:</strong> <a href="https://www.linkclicks.com" target="_blank" rel="noopener noreferrer">www.linkclicks.com</a>
+
+<br>
+
 ### 📢 Ad Tech & SaaS
-🎯 <a href="https://www.linkclicks.com" target="_blank" rel="noopener noreferrer"><strong>Link Clicks Ads Manager</strong></a> - Cross-platform advertising management, simplified
-- Single dashboard to manage, measure, and optimize ads across Meta, Google, LinkedIn, TikTok, Pinterest, Snapchat and more
-- Deep analytics & insights suite: conversion tracking, unique-visitor/location/referrer breakdowns, traffic-quality & bot detection, and drill-down drawers for every metric
-- Universal conversion pixel with built-in e-commerce integrations (Shopify, Wix, WooCommerce)
-- AI-powered creative tools: auto-generate ad copy, images, and video ads, plus keyword and targeting suggestions
-- Website health monitoring with automated scanning and real-time alerts
-- Cross-platform mobile app for advertisers on-the-go
-- 🟢 <strong>Live now:</strong> <a href="https://www.linkclicks.com" target="_blank" rel="noopener noreferrer">www.linkclicks.com</a>
+🎯 <a href="https://www.marketingbase.app" target="_blank" rel="noopener noreferrer"><strong>MarketingBase</strong></a> - AI-powered marketing platform for small businesses, startups and agencies, all in one login
+- **Ads Manager:** manage, measure and optimize campaigns across Meta, Google, LinkedIn, TikTok, Pinterest and Snapchat, with one-click campaign creation and deployment to several platforms at once
+- **Creative Studio:** AI image and video generation *plus* real editing tools (a layered image editor and a timeline video editor), Storyboard, Text to Voice, and 1,000+ ready-made image and video templates
+- **Tracking & Attribution:** a universal pixel, server-side conversions to every ad platform with bot and fraud-click filtering, and ROAS matched to store orders (Wix and WooCommerce)
+- **Web Intelligence:** a free website scanner (SEO, AI visibility, security, performance), uptime and competitor monitoring, and budget alerts
+- **AI built in:** an AI copilot inside the app, plus an MCP server so customers can connect Claude or ChatGPT to their own account
+- iOS and Android apps, and a WordPress plugin listed on WordPress.org
+- 🟢 <strong>Live now:</strong> <a href="https://www.marketingbase.app" target="_blank" rel="noopener noreferrer">www.marketingbase.app</a>
 
 <br>
 
@@ -40,7 +49,7 @@
 <br>
 
 ### 🤖 AI/ML Innovation
-💰 <a href="https://www.TopSavings.com" target="_blank" rel="noopener noreferrer"><strong>TopSavings</strong></a> - Pioneered computer vision for grocery savings
+💰 <strong>TopSavings</strong> - Pioneered computer vision for grocery savings (sunset after launch)
 - Trained custom object detection models for real-time product recognition
 - Returns best prices across stores, saving users money with AI-powered price comparison
 
@@ -87,11 +96,12 @@
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 - TensorFlow for custom model training 
 - Custom TTS (Text-to-Speech) voice training
 - Computer vision and machine learning model development
-- **OpenAI/ChatGPT API integrations** for intelligent features
+- **OpenAI and Claude API integrations** for intelligent features, and MCP servers that connect AI assistants to real product data
 - **Local LLM deployment:** Ollama, Qwen, DeepSeek, Gemma, GPT-OSS
 - Production LLM implementation in web and mobile applications
 - Hybrid cloud/local AI architecture for optimal performance and privacy
@@ -102,7 +112,7 @@
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 - Cross-platform mobile apps for iOS and Android
 - Native platform knowledge and app store deployment
-- Powers CycleCam and LinkClicks mobile apps
+- Powers the CycleCam and MarketingBase mobile apps
 
 
 ### 📱 **App Store Deployment**
@@ -141,10 +151,9 @@
 ![Snapchat](https://img.shields.io/badge/Snapchat-FFFC00?style=for-the-badge&logo=snapchat&logoColor=white)
 ![Pinterest](https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white)
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
-![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)
-- **Cross-platform advertising integrations** for LinkClicks SaaS
+- **Cross-platform advertising integrations** for MarketingBase
 - Meta (Facebook/Instagram), Google Ads, TikTok, Snapchat advertising APIs
-- Pinterest, LinkedIn, and Reddit marketing platform integrations
+- Pinterest and LinkedIn marketing platform integrations
 - Campaign management and analytics across multiple social platforms
 
 ### 🔒 **Security & Best Practices**
